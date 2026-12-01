@@ -239,7 +239,7 @@ Como vimos en la sección anterior, el gran inconveniente de la criptografía si
 
 Como se puede observar en la figura siguiente, se usan 2 claves: una privada y otra pública. Son dos caras de la misma moneda: 
 - A partir de la clave privada se genera una clave pública mediante algoritmos matemáticos complejos. 
-- Lo que cifra una (cualquiera de las dos) se descifra con la otra. 
+- Lo que se cifra con la clave pública solo se puede descifrar con la privada correspondiente. Y lo que se firma con la clave privada se puede verificar con la pública correspondiente.
 - La clave privada sólo la conoce un usuario y debe estar a buen recaudo. 
 - La clave pública se comparte con todo aquel con quien nos interese comunicarnos de forma segura. 
 - El conjunto de claves componen la identidad digital de un usuario o sistema.
